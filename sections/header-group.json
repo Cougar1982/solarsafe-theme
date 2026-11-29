@@ -17,13 +17,13 @@
         "announcement_BxgCk9": {
           "type": "_announcement",
           "settings": {
-            "text": "Welcome to our store",
+            "text": "Solar 4G security for cabins, RVs and remote land",
             "link": "",
-            "font": "var(--font-subheading--family)",
+            "font": "var(--font-accent--family)",
             "font_size": "0.75rem",
             "weight": "",
-            "letter_spacing": "normal",
-            "case": "none"
+            "letter_spacing": "loose",
+            "case": "uppercase"
           },
           "blocks": {}
         }
@@ -36,8 +36,8 @@
         "speed": 5,
         "section_width": "page-width",
         "divider_width": 1,
-        "padding-block-start": 15,
-        "padding-block-end": 15,
+        "padding-block-start": 10,
+        "padding-block-end": 10,
         "divider_color": "{{ settings.color_palette.color3 }}"
       }
     },
