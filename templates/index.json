@@ -11,32 +11,15 @@
   "sections": {
     "hero": {
       "type": "hero",
-      "settings": {
-        "media_type_1": "image",
-        "content_direction": "column",
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "flex-end",
-        "gap": 24,
-        "section_width": "page-width",
-        "section_height": "custom",
-        "section_height_custom": 88,
-        "background_color": "{{ settings.color_palette.color2 }}",
-        "toggle_overlay": true,
-        "overlay_color": "#141613a6",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 100,
-        "padding-block-end": 80
-      },
       "blocks": {
         "hero_title": {
           "type": "text",
           "settings": {
             "text": "<h1>Off-grid.<br>On guard.</h1>",
-            "type_preset": "h1",
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
+            "type_preset": "h1",
             "wrap": "pretty"
           }
         },
@@ -44,22 +27,22 @@
           "type": "text",
           "settings": {
             "text": "<p>Rugged solar cameras and alarms that keep watch over your cabin, RV and land, through rain, snow and dust.</p>",
-            "type_preset": "paragraph",
             "width": "100%",
             "max_width": "narrow",
             "alignment": "left",
-            "wrap": "pretty",
-            "font_size": "1.25rem"
+            "type_preset": "paragraph",
+            "font_size": "1.25rem",
+            "wrap": "pretty"
           }
         },
         "hero_buttons": {
           "type": "group",
           "settings": {
             "content_direction": "row",
+            "vertical_on_mobile": false,
             "gap": 12,
             "width": "fit-content",
-            "height": "fit",
-            "vertical_on_mobile": false
+            "height": "fit"
           },
           "blocks": {
             "hero_btn_primary": {
@@ -89,19 +72,27 @@
         "hero_title",
         "hero_sub",
         "hero_buttons"
-      ]
+      ],
+      "settings": {
+        "media_type_1": "image",
+        "content_direction": "column",
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "flex-end",
+        "gap": 24,
+        "section_width": "page-width",
+        "section_height": "custom",
+        "section_height_custom": 88,
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "toggle_overlay": true,
+        "overlay_color": "#141613a6",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 100,
+        "padding-block-end": 80
+      }
     },
     "spec_band": {
       "type": "section",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "gap": 32,
-        "section_width": "page-width",
-        "background_color": "{{ settings.color_palette.color1 }}",
-        "padding-block-start": 40,
-        "padding-block-end": 40
-      },
       "blocks": {
         "spec_0": {
           "type": "group",
@@ -116,10 +107,10 @@
               "type": "text",
               "settings": {
                 "text": "<h3>4G LTE</h3>",
-                "type_preset": "h4",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "h4",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -128,10 +119,10 @@
               "type": "text",
               "settings": {
                 "text": "<p>Connects on mobile data. No Wi-Fi needed.</p>",
-                "type_preset": "paragraph",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "paragraph",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -155,10 +146,10 @@
               "type": "text",
               "settings": {
                 "text": "<h3>Solar</h3>",
-                "type_preset": "h4",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "h4",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -167,10 +158,10 @@
               "type": "text",
               "settings": {
                 "text": "<p>Recharges itself. No wiring, no outlets.</p>",
-                "type_preset": "paragraph",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "paragraph",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -194,10 +185,10 @@
               "type": "text",
               "settings": {
                 "text": "<h3>IP66</h3>",
-                "type_preset": "h4",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "h4",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -206,10 +197,10 @@
               "type": "text",
               "settings": {
                 "text": "<p>Sealed against rain, dust and snow.</p>",
-                "type_preset": "paragraph",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "paragraph",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -233,10 +224,10 @@
               "type": "text",
               "settings": {
                 "text": "<h3>Phone alerts</h3>",
-                "type_preset": "h4",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "h4",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -245,10 +236,10 @@
               "type": "text",
               "settings": {
                 "text": "<p>Motion alerts and live view, anywhere.</p>",
-                "type_preset": "paragraph",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "paragraph",
                 "wrap": "pretty",
                 "text_color": "{{ settings.color_palette.background }}"
               }
@@ -265,17 +256,19 @@
         "spec_1",
         "spec_2",
         "spec_3"
-      ]
+      ],
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "gap": 32,
+        "section_width": "page-width",
+        "background_color": "{{ settings.color_palette.color1 }}",
+        "padding-block-start": 40,
+        "padding-block-end": 40
+      }
     },
     "use_cases": {
       "type": "section",
-      "settings": {
-        "content_direction": "column",
-        "gap": 32,
-        "section_width": "page-width",
-        "padding-block-start": 96,
-        "padding-block-end": 96
-      },
       "blocks": {
         "uses_head": {
           "type": "group",
@@ -290,10 +283,10 @@
               "type": "text",
               "settings": {
                 "text": "<h2>Built for places Wi-Fi forgot</h2>",
-                "type_preset": "h2",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "h2",
                 "wrap": "pretty"
               }
             },
@@ -301,10 +294,10 @@
               "type": "text",
               "settings": {
                 "text": "<p>If it has sky and a phone signal, you can watch it.</p>",
-                "type_preset": "paragraph",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "paragraph",
                 "wrap": "pretty",
                 "text_color": "#ECEAE3b3"
               }
@@ -319,21 +312,21 @@
           "type": "group",
           "settings": {
             "content_direction": "row",
+            "vertical_on_mobile": true,
             "gap": 16,
             "width": "fill",
-            "height": "fit",
-            "vertical_on_mobile": true
+            "height": "fit"
           },
           "blocks": {
             "use_0": {
               "type": "group",
               "settings": {
                 "content_direction": "column",
+                "vertical_alignment_flex_direction_column": "flex-end",
                 "gap": 12,
                 "width": "fill",
                 "height": "custom",
                 "custom_height": 100,
-                "vertical_alignment_flex_direction_column": "flex-end",
                 "background_media": "none",
                 "background_color": "{{ settings.color_palette.color2 }}",
                 "toggle_overlay": false,
@@ -353,10 +346,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<h3>The cabin</h3>",
-                    "type_preset": "h3",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h3",
                     "wrap": "pretty"
                   }
                 },
@@ -364,10 +357,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Check the place between visits. Know who came up the drive.</p>",
-                    "type_preset": "paragraph",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "paragraph",
                     "wrap": "pretty",
                     "text_color": "#ECEAE3cc"
                   }
@@ -391,11 +384,11 @@
               "type": "group",
               "settings": {
                 "content_direction": "column",
+                "vertical_alignment_flex_direction_column": "flex-end",
                 "gap": 12,
                 "width": "fill",
                 "height": "custom",
                 "custom_height": 100,
-                "vertical_alignment_flex_direction_column": "flex-end",
                 "background_media": "none",
                 "background_color": "{{ settings.color_palette.color2 }}",
                 "toggle_overlay": false,
@@ -415,10 +408,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<h3>The RV and van</h3>",
-                    "type_preset": "h3",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h3",
                     "wrap": "pretty"
                   }
                 },
@@ -426,10 +419,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Watch your rig at the trailhead or in storage over winter.</p>",
-                    "type_preset": "paragraph",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "paragraph",
                     "wrap": "pretty",
                     "text_color": "#ECEAE3cc"
                   }
@@ -453,11 +446,11 @@
               "type": "group",
               "settings": {
                 "content_direction": "column",
+                "vertical_alignment_flex_direction_column": "flex-end",
                 "gap": 12,
                 "width": "fill",
                 "height": "custom",
                 "custom_height": 100,
-                "vertical_alignment_flex_direction_column": "flex-end",
                 "background_media": "none",
                 "background_color": "{{ settings.color_palette.color2 }}",
                 "toggle_overlay": false,
@@ -477,10 +470,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<h3>The land and farm</h3>",
-                    "type_preset": "h3",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h3",
                     "wrap": "pretty"
                   }
                 },
@@ -488,10 +481,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Gates, sheds and fields miles from the nearest router.</p>",
-                    "type_preset": "paragraph",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "paragraph",
                     "wrap": "pretty",
                     "text_color": "#ECEAE3cc"
                   }
@@ -522,7 +515,14 @@
       "block_order": [
         "uses_head",
         "uses_grid"
-      ]
+      ],
+      "settings": {
+        "content_direction": "column",
+        "gap": 32,
+        "section_width": "page-width",
+        "padding-block-start": 96,
+        "padding-block-end": 96
+      }
     },
     "lineup": {
       "type": "product-list",
@@ -706,22 +706,13 @@
         "section_width": "page-width",
         "horizontal_alignment": "flex-start",
         "gap": 32,
+        "background_color": "{{ settings.color_palette.color2 }}",
         "padding-block-start": 80,
-        "padding-block-end": 80,
-        "background_color": "{{ settings.color_palette.color2 }}"
+        "padding-block-end": 80
       }
     },
     "how_it_works": {
       "type": "section",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "gap": 48,
-        "vertical_alignment": "flex-start",
-        "section_width": "page-width",
-        "padding-block-start": 96,
-        "padding-block-end": 96
-      },
       "blocks": {
         "how_head": {
           "type": "group",
@@ -729,18 +720,18 @@
             "content_direction": "column",
             "gap": 16,
             "width": "custom",
-            "height": "fit",
-            "custom_width": 40
+            "custom_width": 40,
+            "height": "fit"
           },
           "blocks": {
             "how_title": {
               "type": "text",
               "settings": {
                 "text": "<h2>Up and running in ten minutes</h2>",
-                "type_preset": "h2",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "h2",
                 "wrap": "pretty"
               }
             },
@@ -748,10 +739,10 @@
               "type": "text",
               "settings": {
                 "text": "<p>No electrician, no router, no cables to bury.</p>",
-                "type_preset": "paragraph",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "paragraph",
                 "wrap": "pretty",
                 "text_color": "#ECEAE3b3"
               }
@@ -777,8 +768,8 @@
             "content_direction": "column",
             "gap": 16,
             "width": "custom",
-            "height": "fit",
-            "custom_width": 60
+            "custom_width": 60,
+            "height": "fit"
           },
           "blocks": {
             "step_0": {
@@ -801,10 +792,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Step 1</p>",
-                    "type_preset": "h6",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h6",
                     "wrap": "pretty",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   }
@@ -813,10 +804,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<h3>Mount it in the sun</h3>",
-                    "type_preset": "h3",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h3",
                     "wrap": "pretty"
                   }
                 },
@@ -824,10 +815,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Strap it to a tree or screw it to a wall. Angle the panel south and you're powered.</p>",
-                    "type_preset": "paragraph",
                     "width": "100%",
                     "max_width": "narrow",
                     "alignment": "left",
+                    "type_preset": "paragraph",
                     "wrap": "pretty",
                     "text_color": "#ECEAE3cc"
                   }
@@ -859,10 +850,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Step 2</p>",
-                    "type_preset": "h6",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h6",
                     "wrap": "pretty",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   }
@@ -871,10 +862,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<h3>Drop in a data SIM</h3>",
-                    "type_preset": "h3",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h3",
                     "wrap": "pretty"
                   }
                 },
@@ -882,10 +873,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Any 4G SIM with a small data plan. The camera connects on its own.</p>",
-                    "type_preset": "paragraph",
                     "width": "100%",
                     "max_width": "narrow",
                     "alignment": "left",
+                    "type_preset": "paragraph",
                     "wrap": "pretty",
                     "text_color": "#ECEAE3cc"
                   }
@@ -917,10 +908,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Step 3</p>",
-                    "type_preset": "h6",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h6",
                     "wrap": "pretty",
                     "text_color": "{{ settings.color_palette.color1 }}"
                   }
@@ -929,10 +920,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<h3>Watch from anywhere</h3>",
-                    "type_preset": "h3",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
+                    "type_preset": "h3",
                     "wrap": "pretty"
                   }
                 },
@@ -940,10 +931,10 @@
                   "type": "text",
                   "settings": {
                     "text": "<p>Get motion alerts on your phone and check the live view whenever you like.</p>",
-                    "type_preset": "paragraph",
                     "width": "100%",
                     "max_width": "narrow",
                     "alignment": "left",
+                    "type_preset": "paragraph",
                     "wrap": "pretty",
                     "text_color": "#ECEAE3cc"
                   }
@@ -966,29 +957,19 @@
       "block_order": [
         "how_head",
         "how_steps"
-      ]
+      ],
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "vertical_alignment": "flex-start",
+        "gap": 48,
+        "section_width": "page-width",
+        "padding-block-start": 96,
+        "padding-block-end": 96
+      }
     },
     "gear": {
       "type": "collection-list",
-      "settings": {
-        "collection_list": [
-          "alarms-sensors",
-          "solar-lighting",
-          "camping-emergency",
-          "accessories"
-        ],
-        "layout_type": "grid",
-        "columns": 4,
-        "mobile_columns": "2",
-        "columns_gap": 16,
-        "rows_gap": 16,
-        "max_collections": 4,
-        "section_width": "page-width",
-        "gap": 32,
-        "background_color": "{{ settings.color_palette.color2 }}",
-        "padding-block-start": 80,
-        "padding-block-end": 80
-      },
       "blocks": {
         "gear_head": {
           "type": "group",
@@ -1003,10 +984,10 @@
               "type": "text",
               "settings": {
                 "text": "<h2>Gear for the rest of the trip</h2>",
-                "type_preset": "h2",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
+                "type_preset": "h2",
                 "wrap": "pretty"
               }
             }
@@ -1019,9 +1000,9 @@
           "type": "_collection-card",
           "static": true,
           "settings": {
+            "placement": "below_image",
             "horizontal_alignment": "flex-start",
             "vertical_alignment": "flex-end",
-            "placement": "below_image",
             "border": "solid",
             "border_width": 1,
             "border_color": "{{ settings.color_palette.color3 }}",
@@ -1054,7 +1035,26 @@
       },
       "block_order": [
         "gear_head"
-      ]
+      ],
+      "settings": {
+        "collection_list": [
+          "alarms-sensors",
+          "solar-lighting",
+          "video-doorbells",
+          "accessories"
+        ],
+        "layout_type": "grid",
+        "columns": 4,
+        "mobile_columns": "2",
+        "columns_gap": 16,
+        "rows_gap": 16,
+        "max_collections": 4,
+        "section_width": "page-width",
+        "gap": 32,
+        "background_color": "{{ settings.color_palette.color2 }}",
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      }
     }
   },
   "order": [
