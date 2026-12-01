@@ -1,8 +1,8 @@
 # SolarSafe Outdoors — design contract
 
 ## Brand overview
-SolarSafe Outdoors sells solar-powered 4G security cameras, alarms, solar lighting and off-grid gear.
-Buyers own cabins, RVs and vans, farms or remote land, or hunt and camp. They need to watch over places with no Wi-Fi and no power.
+SolarSafe Outdoors sells wire-free, solar-powered security for the outside of the home: Wi-Fi cameras, motion lights, alarms and video doorbells, plus 4G cameras for remote properties.
+Buyers are homeowners who want to protect doors, driveways, gardens and gates without running cables or calling an electrician. A smaller group owns second homes, cabins or land with no Wi-Fi.
 The site should feel tough, capable and trustworthy: gear that keeps working in rain, snow and dust.
 
 ## Design thesis
@@ -44,7 +44,7 @@ Only the H1 is uppercase. Other headings stay in sentence case.
 - Spec band: orange background, four Space Mono uppercase specs.
 
 ## Dos and don'ts
-- Do lead with what the gear does off-grid: 4G, solar, weatherproof.
+- Do lead with what the gear does: solar, wire-free, weatherproof, phone alerts.
 - Do keep copy short and direct, in a confident field-manual voice.
 - Do use real product and landscape photography; dark, moody, outdoors.
 - Don't use orange for large text blocks or more than one band per page.

@@ -80,7 +80,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>New gear, field tests and off-grid tips. A few emails a month, no spam.</p>",
+                "text": "<p>New gear, install guides and home security tips. A few emails a month, no spam.</p>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "left",
